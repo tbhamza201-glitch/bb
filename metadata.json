@@ -1,0 +1,6 @@
+{
+  "name": "حمزة سات | متجر اشتراكات IPTV",
+  "description": "اشترك في أقوى سيرفرات IPTV في الجزائر والوطن العربي بأفضل الأسعار. نوفر اشتراكات Neo 4K, Dar TV, IBO Player وغيرها مع أكواد تحميل التطبيقات السريعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
